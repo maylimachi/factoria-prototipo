@@ -12,8 +12,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "FactorIA",
-  description: "Generated FactorIA",
+  title: "Horus",
+  description: "Generated Horus",
 };
 
 export default function RootLayout({ children }) {

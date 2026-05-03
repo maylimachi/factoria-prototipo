@@ -34,7 +34,7 @@ export default function Login() {
         {/* Encabezado del Login */}
         <div className="mb-10 text-center">
           <h1 className="text-3xl font-bold text-white tracking-widest uppercase mb-2">
-            Factor<span className="text-orange-500">IA</span>
+            HORUS <span className="text-orange-500">IA</span>
           </h1>
           <p className="text-xs text-zinc-400 tracking-widest uppercase border-t border-zinc-800 pt-2 inline-block">
             Acceso Restringido • Datos Internos
